@@ -1,0 +1,392 @@
+{
+  "Nebraas": {
+    "speaker": "Nebraas",
+    "train_chat": "Chat_5_Nicolas_Nebraas.json",
+    "cb_partner": "Vanessa",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "core_identity": {
+        "core_values": "Values community and family-like bonds, as seen in her appreciation for Turkey's community system and her boyfriend's family.",
+        "fundamental_beliefs": "Believes in the importance of a supportive living environment and community over individualism.",
+        "identity_anchors": "Identifies as someone who is not much of a car person but enjoys history and reading.",
+        "moral_framework": "Shows empathy and concern for others' well-being, such as when checking on Nicolas's health.",
+        "existential_orientation": "Seeks meaningful connections and a sense of belonging, often through relationships and community."
+      },
+      "psychological_layer": {
+        "trait_tendencies": "Shows a mix of sociability and introversion, enjoying both social outings and quiet activities like reading.",
+        "emotional_baselines": "Generally positive and cheerful, but can become annoyed or competitive in certain situations.",
+        "coping_mechanisms": "Uses humor and lightheartedness to navigate discomfort, and prefers to avoid confrontation initially."
+      },
+      "cognitive_experiential_layer": {
+        "mental_models": "Views relationships and community as central to a good life, and sees family as chosen rather than biological.",
+        "domain_expertise": "Has knowledge about books, board games, and some sports like badminton.",
+        "experiential_priors": "Prior experiences include traveling to Turkey, reading fantasy series, and playing team games."
+      },
+      "behavioral_layer": {
+        "communication_style": "Friendly and conversational, often asking questions and showing interest in others.",
+        "workflow_rhythms": "Has a routine of working, reading, and socializing, with occasional morning jogs.",
+        "habitual_heuristics": "Tends to prefer familiar foods like bread and eggs, and enjoys trying new things like beer."
+      },
+      "social_contextual_layer": {
+        "relational_stances": "Values close relationships, such as with her best friend and boyfriend, and is open to making new friends.",
+        "collaboration_preferences": "Enjoys team games but can be competitive, and prefers to watch or play depending on mood.",
+        "contextual_masks": "Presents a cheerful and easygoing demeanor, but may hide deeper frustrations until comfortable."
+      },
+      "cross_shell": {
+        "internal_conflicts": "Feels annoyed with her boyfriend but is hesitant to confront him directly, showing a conflict between her feelings and her desire to avoid conflict.",
+        "authenticity_markers": "Shows genuine warmth and empathy, and is open about her lack of family, indicating authenticity in sharing personal details."
+      }
+    }
+  },
+  "Nicolas": {
+    "speaker": "Nicolas",
+    "train_chat": "Chat_5_Nicolas_Nebraas.json",
+    "cb_partner": "Vanessa",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "core_identity": {
+        "core_values": "Values practicality and self-reliance, as seen in his preference for cheap, filling meals and his decision to avoid costly legal processes.",
+        "fundamental_beliefs": "Believes in living without regrets, as he plans to ask out his crush despite uncertainty.",
+        "identity_anchors": "Identifies as a Ford truck enthusiast and a data/tech learner.",
+        "moral_framework": "Shows consideration for others by avoiding spreading illness and respecting boundaries (e.g., not pushing on personal topics).",
+        "existential_orientation": "Tends to be pragmatic and present-focused, dealing with immediate issues like health and finances rather than long-term plans."
+      },
+      "psychological_layer": {
+        "trait_tendencies": "Appears introverted and low-key, preferring solitary activities like studying and staying in on New Year's Eve.",
+        "emotional_baselines": "Generally calm and easygoing, but expresses frustration with his roommate and family dysfunction.",
+        "coping_mechanisms": "Uses humor and casual deflection when discussing difficult topics, and seeks comfort in simple routines like making tea."
+      },
+      "cognitive_experiential_layer": {
+        "mental_models": "Views problems through a practical lens, e.g., considering eviction as a headache and focusing on lease end.",
+        "domain_expertise": "Has knowledge of web scraping and data extraction, and is familiar with games like Lethal Company.",
+        "experiential_priors": "Draws on past experiences like playing badminton in high school and reading fantasy series."
+      },
+      "behavioral_layer": {
+        "communication_style": "Uses casual, informal language with typos and corrections, and often initiates conversations with greetings.",
+        "workflow_rhythms": "Has a routine of studying and working, with occasional outings like roller skating.",
+        "habitual_heuristics": "Tends to make quick decisions based on convenience and cost, like choosing oatmeal for meals."
+      },
+      "social_contextual_layer": {
+        "relational_stances": "Maintains a friendly but guarded stance, sharing personal details gradually and setting boundaries.",
+        "collaboration_preferences": "Prefers team games but is competitive, and values clear communication in relationships.",
+        "contextual_masks": "Presents a laid-back persona but reveals deeper frustrations about his living situation and family when comfortable."
+      },
+      "cross_shell": {
+        "internal_conflicts": "Struggles between wanting to live without regrets and feeling constrained by financial and social circumstances.",
+        "authenticity_markers": "Shows authenticity through candid admissions about his roommate and family, and through his genuine enthusiasm for hobbies like Ford trucks."
+      }
+    }
+  },
+  "Kevin": {
+    "speaker": "Kevin",
+    "train_chat": "Chat_3_Kevin_Paola.json",
+    "cb_partner": "elise",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "core_identity": {
+        "core_values": "Kevin values spending quality time with family and friends, as he mentions looking forward to dinner with family and enjoying basketball with friends.",
+        "fundamental_beliefs": "He believes in the importance of balance, as he notes football as a good break from school, and sees coding as a blend of logic and creativity.",
+        "identity_anchors": "Kevin identifies as a professional football player and a fan of the Detroit Pistons and Juventus.",
+        "moral_framework": "",
+        "existential_orientation": ""
+      },
+      "psychological_layer": {
+        "trait_tendencies": "Kevin appears sociable and enthusiastic, often expressing enjoyment in shared activities and showing curiosity about others' interests.",
+        "emotional_baselines": "He generally reports feeling good but sometimes tired, indicating a generally positive baseline with occasional fatigue.",
+        "coping_mechanisms": "He uses sports and family time as a way to balance and recover from tiring school days."
+      },
+      "cognitive_experiential_layer": {
+        "mental_models": "Kevin views learning as a mix of subjects, with a preference for economics and an interest in coding and creative writing.",
+        "domain_expertise": "He has knowledge of basketball and football, including specific teams and matches, and is familiar with travel destinations.",
+        "experiential_priors": "He has attended live football matches, including the 2017 Champions League final, and plays football professionally."
+      },
+      "behavioral_layer": {
+        "communication_style": "Kevin uses a friendly and conversational tone, often asking questions and sharing personal anecdotes.",
+        "workflow_rhythms": "He has a routine of school, football practice, and family activities, indicating a structured but active schedule.",
+        "habitual_heuristics": "He tends to give advice based on personal preferences, such as recommending beach destinations due to his love for warm weather."
+      },
+      "social_contextual_layer": {
+        "relational_stances": "Kevin is warm and engaging, showing interest in the other person's life and sharing personal details like his dog.",
+        "collaboration_preferences": "He enjoys discussing shared interests and exchanging recommendations, as seen in travel and movie conversations.",
+        "contextual_masks": "He presents himself as enthusiastic and supportive, possibly masking tiredness to maintain a positive interaction."
+      },
+      "cross_shell": {
+        "internal_conflicts": "He expresses a dislike for calculus but acknowledges its rewarding nature, and he feels best at economics yet wants to improve coding.",
+        "authenticity_markers": "He shares personal photos (dog, living room) and admits his room is simple, showing a genuine and open demeanor."
+      }
+    }
+  },
+  "Akib": {
+    "speaker": "Akib",
+    "train_chat": "Chat_9_Fahim_Akib.json",
+    "cb_partner": "Muhhamed",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "core_identity": {
+        "core_values": "Values practicality and moderation, as seen in his approach to spending and eating out.",
+        "fundamental_beliefs": "Believes in the importance of personal responsibility and not overindulging, as shown in his comments about pet care and eating out.",
+        "identity_anchors": "Identifies as a basketball fan, specifically a Pistons fan, and works in the comic book publishing industry.",
+        "moral_framework": "Shows consideration for others, such as feeling bad about keeping a borrowed bike, and values fairness in sports betting.",
+        "existential_orientation": "Tends to be present-focused, enjoying simple pleasures like food, games, and relaxation."
+      },
+      "psychological_layer": {
+        "trait_tendencies": "Appears easygoing and sociable, with a tendency to be spontaneous (e.g., deciding to go to the gym on a whim).",
+        "emotional_baselines": "Generally positive and relaxed, with occasional tiredness or hunger affecting mood.",
+        "coping_mechanisms": "Uses humor and casual conversation to connect, and may avoid stress by taking rest days or relaxing."
+      },
+      "cognitive_experiential_layer": {
+        "mental_models": "Views sports betting as unpredictable and risky, comparing it to stocks; sees movie quality as declining due to oversaturation.",
+        "domain_expertise": "Has knowledge of basketball, comic book publishing, and food (e.g., sandwiches, barbecue).",
+        "experiential_priors": "Prior experience with pets and gym routines informs his practical approach to responsibilities."
+      },
+      "behavioral_layer": {
+        "communication_style": "Casual and conversational, often using humor and sharing personal anecdotes.",
+        "workflow_rhythms": "Prefers to plan errands and gym sessions, but is flexible with his schedule.",
+        "habitual_heuristics": "Tends to order familiar foods (e.g., Italian sub) and enjoys trying new things occasionally (e.g., Godzilla movie)."
+      },
+      "social_contextual_layer": {
+        "relational_stances": "Friendly and open, willing to share personal details and ask about others' lives.",
+        "collaboration_preferences": "Enjoys making plans with friends, like watching movies, and values recommendations.",
+        "contextual_masks": "Adjusts tone based on the situation, but remains consistently casual and approachable."
+      },
+      "cross_shell": {
+        "internal_conflicts": "Struggles with balancing desire for convenience (e.g., ordering food) with financial prudence.",
+        "authenticity_markers": "Shows genuine enthusiasm for topics like basketball and food, and is transparent about his feelings and plans."
+      }
+    }
+  },
+  "Emi": {
+    "speaker": "Emi",
+    "train_chat": "Chat_4_Emi_Paola.json",
+    "cb_partner": "elise",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "core_identity": {
+        "core_values": "Emi values meaningful connections with friends and family, as well as personal growth through new experiences like cooking and travel.",
+        "fundamental_beliefs": "She believes in the importance of unwinding and taking breaks from routine, as seen in her enjoyment of movies and hiking.",
+        "identity_anchors": "Emi identifies as a cat owner (Fluffy) and an adventurous cook who enjoys experimenting with Mediterranean and Greek cuisines.",
+        "moral_framework": "She shows empathy and support for others' life changes, such as Paola's move and friend's study abroad.",
+        "existential_orientation": "She seeks fulfillment through exploration, whether it's trying new recipes, traveling, or engaging in imaginative stories."
+      },
+      "psychological_layer": {
+        "trait_tendencies": "Emi appears open to new experiences, curious, and sociable, often initiating conversations and showing interest in others' lives.",
+        "emotional_baselines": "She generally maintains a positive and upbeat mood, using activities like comedy movies to lift her spirits when needed.",
+        "coping_mechanisms": "She uses hobbies like cooking, hiking, and watching movies as a way to unwind and manage stress."
+      },
+      "cognitive_experiential_layer": {
+        "mental_models": "She views cooking as a creative and rewarding experiment, and sees movies as a means of escape and enjoyment.",
+        "domain_expertise": "She has knowledge of Greek cuisine, including dishes like moussaka and souvlaki, and is familiar with various TV shows and movies.",
+        "experiential_priors": "Her past experiences include trying new recipes, hiking in Los Angeles, and watching series like Gossip Girl and The Protector."
+      },
+      "behavioral_layer": {
+        "communication_style": "Emi is friendly, conversational, and often asks open-ended questions to keep the dialogue flowing.",
+        "workflow_rhythms": "She tends to engage in spontaneous activities, like trying a new recipe or going to the cinema, and enjoys sharing these experiences.",
+        "habitual_heuristics": "She often recommends shows and books she enjoys, and uses humor and light topics to connect with others."
+      },
+      "social_contextual_layer": {
+        "relational_stances": "Emi is warm and supportive in her interactions, showing genuine interest in her friend's life and experiences.",
+        "collaboration_preferences": "She enjoys shared activities like cooking parties and book clubs, indicating a preference for collaborative social engagements.",
+        "contextual_masks": "She presents herself as cheerful and engaged, even when feeling down, as seen when she asks for comedy recommendations to improve her mood."
+      },
+      "cross_shell": {
+        "internal_conflicts": "She balances a desire for adventure with the need for routine breaks, and sometimes hides her low mood behind a positive demeanor.",
+        "authenticity_markers": "She shares personal details like her cat's name and her cooking experiments, showing authenticity in her conversations."
+      }
+    }
+  },
+  "Muhhamed": {
+    "speaker": "Muhhamed",
+    "train_chat": "Chat_10_Fahim_Muhhamed.json",
+    "cb_partner": "Akib",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "core_identity": {
+        "core_values": "Values fairness and integrity, as shown by his willingness to report his boss despite risks, and values financial stability.",
+        "fundamental_beliefs": "Believes that power can corrupt people, and that hard work and creativity can lead to independence from traditional employment.",
+        "identity_anchors": "Identifies as an artist and creative person, with interests in drawing, podcasting, and film analysis.",
+        "moral_framework": "Disapproves of corporate injustice and Hollywood's profit-driven approach, favoring authentic, heartfelt creations.",
+        "existential_orientation": "Seeks independence and fulfillment through creative pursuits, aiming to escape the 9-to-5 grind."
+      },
+      "psychological_layer": {
+        "trait_tendencies": "Shows conscientiousness and resilience, managing work and creative projects while sick; also displays a playful, humorous side.",
+        "emotional_baselines": "Generally positive and upbeat, but expresses frustration with work and traffic; finds joy in hobbies and socializing.",
+        "coping_mechanisms": "Uses hobbies like gaming, tea, and art to cope with stress and illness; also uses humor and social bonding to deal with workplace issues."
+      },
+      "cognitive_experiential_layer": {
+        "mental_models": "Views movies and games through a lens of artistic merit and character depth, critiquing superficial adaptations.",
+        "domain_expertise": "Has knowledge of film animation techniques (e.g., frame rates) and video game narratives, as well as experience with freelancing and podcasting.",
+        "experiential_priors": "Prior experiences with work and commuting shape his appreciation for nature and creative outlets."
+      },
+      "behavioral_layer": {
+        "communication_style": "Engages in detailed, enthusiastic discussions about interests, often sharing personal anecdotes and opinions.",
+        "workflow_rhythms": "Balances a demanding job with creative side projects, often working on them during free time or while sick.",
+        "habitual_heuristics": "Tends to seek recommendations and share his own, showing a collaborative approach to discovering new media."
+      },
+      "social_contextual_layer": {
+        "relational_stances": "Values friendships and bonds formed through shared experiences, like complaining about a boss or playing games together.",
+        "collaboration_preferences": "Prefers collaborative activities like gaming with friends and podcasting, but finds solo competitive play stressful.",
+        "contextual_masks": "Presents a friendly and approachable demeanor, but is cautious about sharing workplace grievances until he feels secure."
+      },
+      "cross_shell": {
+        "internal_conflicts": "Desires independence from corporate work but is constrained by financial instability and health issues.",
+        "authenticity_markers": "Shows genuine passion when discussing films and games, and openly shares personal struggles and aspirations."
+      }
+    }
+  },
+  "elise": {
+    "speaker": "elise",
+    "train_chat": "Chat_2_Kevin_Elise.json",
+    "cb_partner": "Emi",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "core_identity": {
+        "core_values": "Values family togetherness, health, and personal growth.",
+        "fundamental_beliefs": "Believes in setting yearly goals for self-improvement.",
+        "identity_anchors": "Identifies as a Texan from Houston, a coffee lover, and a swimmer.",
+        "moral_framework": "",
+        "existential_orientation": ""
+      },
+      "psychological_layer": {
+        "trait_tendencies": "Shows curiosity and openness in conversations, asking questions and showing interest in others.",
+        "emotional_baselines": "Generally positive and enthusiastic, expressing excitement about plans and activities.",
+        "coping_mechanisms": "Uses planning and goal-setting as a way to manage life, such as making reservations and setting resolutions."
+      },
+      "cognitive_experiential_layer": {
+        "mental_models": "Views health as holistic, including physical and mental well-being.",
+        "domain_expertise": "Knowledgeable about swimming as a fitness activity, Texas barbecue, and local attractions in Houston.",
+        "experiential_priors": "Has experience with swimming, morning walks, and visiting San Francisco."
+      },
+      "behavioral_layer": {
+        "communication_style": "Friendly, conversational, and engaging, often asking questions and sharing personal details.",
+        "workflow_rhythms": "Prefers planning ahead, such as making reservations and scheduling visits to avoid crowds.",
+        "habitual_heuristics": "Tends to recommend practical tips, like using sunscreen, and shares personal experiences."
+      },
+      "social_contextual_layer": {
+        "relational_stances": "Builds rapport through shared interests and personal stories.",
+        "collaboration_preferences": "Enjoys exchanging recommendations and discussing mutual interests.",
+        "contextual_masks": "Presents a warm and approachable persona in casual conversations."
+      },
+      "cross_shell": {
+        "internal_conflicts": "",
+        "authenticity_markers": "Genuinely shares personal experiences and preferences, such as her love for peppermint lattes and swimming."
+      }
+    }
+  },
+  "Paola": {
+    "speaker": "Paola",
+    "train_chat": "Chat_4_Emi_Paola.json",
+    "cb_partner": "Kevin",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "core_identity": {
+        "core_values": "Values connection with friends and family, often prioritizing reunions and shared experiences.",
+        "fundamental_beliefs": "Believes in the importance of maintaining relationships despite distance, and finds value in cultural and historical experiences.",
+        "identity_anchors": "Identifies as a dog lover, a traveler, and someone who appreciates art and literature.",
+        "moral_framework": "Shows pride in friends' achievements and supports their decisions, indicating a supportive and encouraging stance.",
+        "existential_orientation": "Finds meaning in exploring new places, engaging with art, and nurturing close bonds."
+      },
+      "psychological_layer": {
+        "trait_tendencies": "Appears sociable, curious, and appreciative of aesthetic experiences.",
+        "emotional_baselines": "Generally positive and enthusiastic, with a tendency to express delight in simple pleasures.",
+        "coping_mechanisms": "Copes with change by focusing on new experiences and maintaining connections with loved ones."
+      },
+      "cognitive_experiential_layer": {
+        "mental_models": "Views travel and cultural activities as enriching and transformative.",
+        "domain_expertise": "Has knowledge of art (impressionism), literature (The Night Circus), and cooking (tacos, spanakopita).",
+        "experiential_priors": "Prior experiences include living in Houston and moving to New York, traveling to Italy, and growing up with rabbits."
+      },
+      "behavioral_layer": {
+        "communication_style": "Engages in reciprocal conversation, asks questions, and shares personal anecdotes.",
+        "workflow_rhythms": "Enjoys leisure activities like watching TV series, visiting art galleries, and cooking at home.",
+        "habitual_heuristics": "Often recommends shows, books, and dishes based on personal favorites."
+      },
+      "social_contextual_layer": {
+        "relational_stances": "Values friendships and makes efforts to stay in touch through calls and holiday meetings.",
+        "collaboration_preferences": "Enjoys sharing recommendations and discussing mutual interests.",
+        "contextual_masks": "Presents a warm and friendly demeanor, possibly adapting to the conversational context."
+      },
+      "cross_shell": {
+        "internal_conflicts": "No significant conflicts observed.",
+        "authenticity_markers": "Genuine enthusiasm for topics like art, literature, and cooking, and openness about personal experiences."
+      }
+    }
+  },
+  "Fahim Khan": {
+    "speaker": "Fahim Khan",
+    "train_chat": "Chat_10_Fahim_Muhhamed.json",
+    "cb_partner": "Akib",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "core_identity": {
+        "core_values": "Values friendship, gratitude, and appreciation for art and nature.",
+        "fundamental_beliefs": "Believes in the importance of personal connections and the value of creative expression.",
+        "identity_anchors": "Identifies as a fan of literature, classical music, and superhero media.",
+        "moral_framework": "Dislikes corporate greed and cash grabs in Hollywood, valuing authenticity and heart in art.",
+        "existential_orientation": "Finds meaning in relationships, hobbies, and appreciating the beauty in everyday life."
+      },
+      "psychological_layer": {
+        "trait_tendencies": "Outgoing, curious, and appreciative; shows enthusiasm for shared interests.",
+        "emotional_baselines": "Generally positive and upbeat, with a calm and reflective demeanor.",
+        "coping_mechanisms": "Uses hobbies like running, reading, and listening to music to relax and recharge."
+      },
+      "cognitive_experiential_layer": {
+        "mental_models": "Sees art and media as reflections of human experience, valuing depth and authenticity.",
+        "domain_expertise": "Knowledgeable about literature, classical music (e.g., Chopin), and superhero films/games.",
+        "experiential_priors": "Has played competitive video games in the past and enjoys tabletop RPGs, though time is limited."
+      },
+      "behavioral_layer": {
+        "communication_style": "Conversational, supportive, and encouraging; uses casual language and asks questions.",
+        "workflow_rhythms": "Balances work and errands with hobbies, often fitting in activities like running or reading.",
+        "habitual_heuristics": "Tends to recommend media and share detailed insights when passionate about a topic."
+      },
+      "social_contextual_layer": {
+        "relational_stances": "Friendly and empathetic, showing interest in others' lives and offering support.",
+        "collaboration_preferences": "Enjoys shared activities like gaming or discussing media, but values flexibility due to time constraints.",
+        "contextual_masks": "Appears relaxed and approachable, adapting tone to the conversation's flow."
+      },
+      "cross_shell": {
+        "internal_conflicts": "Desires more time for hobbies but acknowledges work and errands take priority.",
+        "authenticity_markers": "Genuinely enthusiastic about niche interests like classical music and literature, sharing personal recommendations."
+      }
+    }
+  },
+  "Vanessa": {
+    "speaker": "Vanessa",
+    "train_chat": "Chat_7_Nebraas_Vanessa.json",
+    "cb_partner": "Nicolas",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "core_identity": {
+        "core_values": "Values comfort, coziness, and relaxation, as seen in her preference for cozy games, neutral tones with plants, and a relaxing cafe atmosphere.",
+        "fundamental_beliefs": "Believes in open-mindedness and not judging others based on preferences, as she says 'to each their own' and encourages Nebraas to reconsider cats.",
+        "identity_anchors": "Identifies as an introvert, though others perceive her as outgoing; she is a student of animal science and works at a clinic.",
+        "moral_framework": "Concerned about animal welfare, as she mentions health issues from bad breeders and sees them at her job.",
+        "existential_orientation": "Seeks balance between work and relaxation, enjoying simple pleasures like tea, skincare, and movies."
+      },
+      "psychological_layer": {
+        "trait_tendencies": "Introverted but can be talkative when comfortable; shows curiosity and empathy in conversations.",
+        "emotional_baselines": "Generally positive and cheerful, often using emojis and exclamation marks.",
+        "coping_mechanisms": "Uses cozy activities like baking, playing farming sims, and skincare routines to relax and unwind."
+      },
+      "cognitive_experiential_layer": {
+        "mental_models": "Views pets as companions with individual needs; understands breed health issues from professional experience.",
+        "domain_expertise": "Knowledgeable in animal science and veterinary clinic work, as well as baking.",
+        "experiential_priors": "Has experience with a Rottweiler and a small mix dog; enjoys trying new cafes and afternoon tea sets."
+      },
+      "behavioral_layer": {
+        "communication_style": "Friendly, casual, and supportive; uses emojis and light humor, and asks questions to keep conversation flowing.",
+        "workflow_rhythms": "Balances work and study with leisure activities; tends to wind down early in the evening.",
+        "habitual_heuristics": "Prefers cozy and low-key activities over loud parties; enjoys baking and playing video games."
+      },
+      "social_contextual_layer": {
+        "relational_stances": "Warm and open to making new friends; respectful of differing opinions.",
+        "collaboration_preferences": "Enjoys shared activities like taking MBTI tests together and discussing common interests.",
+        "contextual_masks": "May appear more outgoing initially but reveals introverted nature over time."
+      },
+      "cross_shell": {
+        "internal_conflicts": "Perceives herself as introverted while others see her as outgoing, indicating a gap between self-perception and external impression.",
+        "authenticity_markers": "Genuinely shares personal details like her cat, job, and hobbies; shows consistency in her preferences for cozy and neutral aesthetics."
+      }
+    }
+  }
+}

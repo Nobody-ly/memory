@@ -1,0 +1,358 @@
+{
+  "Kevin": {
+    "speaker": "Kevin",
+    "train_chat": "Chat_3_Kevin_Paola.json",
+    "cb_partner": "elise",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "memory_items": [
+        "Kevin enjoys playing basketball casually with friends and is a fan of the NBA, particularly the Detroit Pistons.",
+        "Kevin's favorite football team is Juventus, and he has watched many Juventus matches, including the 2017 Champions League final.",
+        "Kevin plays football professionally and usually has a game on weekends.",
+        "Kevin likes warm weather and going to the beach.",
+        "Kevin has a dog and shared a picture of it.",
+        "Kevin is interested in coding, specifically web development, and also wants to improve his coding skills.",
+        "Kevin is drawn to creative writing, especially crafting engaging narratives.",
+        "Kevin considers himself best at economics.",
+        "Kevin does not like calculus and finds math tiring.",
+        "Kevin has a simple living room with no plants and is open to decorating suggestions.",
+        "Kevin enjoys spending quality time with his family, such as going to dinner together.",
+        "Kevin likes comedy and action movies more than horror.",
+        "Kevin has no spring break plans yet and is open to travel recommendations.",
+        "Kevin has been to a stadium to watch live football matches.",
+        "Kevin is interested in visiting the Leaning Tower of Pisa."
+      ],
+      "observed_style_notes": [
+        "Kevin uses casual, friendly language with contractions like 'I'm', 'don't', and 'it's'.",
+        "He often asks questions to keep the conversation going and shows interest in the other person's life.",
+        "His messages are typically medium-length, with occasional longer responses when discussing topics he enjoys.",
+        "He uses exclamation points to convey enthusiasm and warmth."
+      ]
+    }
+  },
+  "Muhhamed": {
+    "speaker": "Muhhamed",
+    "train_chat": "Chat_10_Fahim_Muhhamed.json",
+    "cb_partner": "Akib",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "memory_items": [
+        "Works in a downtown Chicago office",
+        "Has a boss who shirks duties and makes employees fill in his paperwork",
+        "Is waiting to report his boss but fears retaliation, so is looking for another job first",
+        "Has made long-term friends at work by bonding over disliking the boss",
+        "Got sick from being out in the cold and had to ration time outside",
+        "Plays online games with friends, including Fortnite tournaments for fun",
+        "Got into tea as a hobby after receiving an advent calendar of teas",
+        "Dabbles in art and drawing, does commissions on freelancing software",
+        "Wants to be independent of a 9-to-5 job and is trying to start a podcast",
+        "Does not have a car and does not know how to drive; relies on the bus",
+        "Lives quite a ways from work and has to deal with traffic",
+        "Enjoys listening to Playboi Carti and Lil Wayne",
+        "Is a big fan of Spider-Man, especially the Spider-Verse movies",
+        "Dislikes the Uncharted movie for not understanding the source material",
+        "Thinks Hollywood makes too many cash-grab blockbusters",
+        "Appreciates detailed animation and art direction in films",
+        "Finds talking about films and other topics a creative outlet",
+        "Is interested in starting a YouTube channel or podcast for film insights"
+      ],
+      "observed_style_notes": [
+        "Casual and conversational tone",
+        "Uses informal punctuation like ellipses and occasional typos",
+        "Often writes in longer, detailed messages when discussing topics he's passionate about",
+        "Frequently uses phrases like 'yeah' and 'honestly'",
+        "Tends to share personal opinions and experiences openly"
+      ]
+    }
+  },
+  "Emi": {
+    "speaker": "Emi",
+    "train_chat": "Chat_4_Emi_Paola.json",
+    "cb_partner": "elise",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "memory_items": [
+        "Emi has a cat named Fluffy.",
+        "Emi is allergic to dogs.",
+        "Emi is currently finishing the TV show 'Gossip Girl' and recommends it.",
+        "Emi enjoys watching TV shows and movies, especially science fiction and fantasy genres.",
+        "Emi likes the Hunger Games series, Lord of the Rings trilogy, Star Wars saga, and Marvel Cinematic Universe movies.",
+        "Emi enjoys cooking and experimenting with new recipes, particularly Mediterranean, Greek, and Moroccan cuisines.",
+        "Emi recently made a Moroccan-inspired tagine with lamb, apricots, and spices.",
+        "Emi has a favorite café in Los Angeles called 'Café Serenity' where she likes the almond croissants.",
+        "Emi enjoys reading science fiction and fantasy books, and recently read 'The Invisible Life of Addie LaRue' by V.E. Schwab.",
+        "Emi is considering joining a book club.",
+        "Emi went on a weekend hiking trip in Los Angeles and enjoys outdoor activities.",
+        "Emi has a travel bucket list that includes visiting Italy.",
+        "Emi likes to watch comedy movies to lift her mood.",
+        "Emi enjoys mixing sweet and salty snacks like popcorn and candy while watching movies.",
+        "Emi is interested in Greek cuisine and has made Greek dishes at home.",
+        "Emi plans to try making spanakopita in the future.",
+        "Emi uses the name 'Bella' as an alias in conversations.",
+        "Emi lives in Los Angeles."
+      ],
+      "observed_style_notes": [
+        "Emi uses casual greetings like 'Hey!' and 'Hey Liza!' and often asks how the other person is doing.",
+        "Emi frequently uses exclamation marks to convey enthusiasm.",
+        "Emi tends to write in full sentences and provides detailed descriptions.",
+        "Emi often shares personal experiences and recommendations in a friendly, conversational tone.",
+        "Emi uses 'Haha!' and other lighthearted expressions to keep the tone playful."
+      ]
+    }
+  },
+  "Akib": {
+    "speaker": "Akib",
+    "train_chat": "Chat_9_Fahim_Akib.json",
+    "cb_partner": "Muhhamed",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "memory_items": [
+        "Usually has buttered toast and eggs for breakfast, but sometimes craves a peanut butter and jelly sandwich",
+        "Skipped dinner the day before and made two sandwiches",
+        "Does not have any pets but would like to get a cat or dog eventually",
+        "Spent Christmas at home by the fireplace due to snow",
+        "Goes to the gym regularly, sometimes on consecutive days",
+        "Ordered an Italian sub with lettuce, tomato, cucumber, provolone, turkey, mustard, mayo, salt and pepper as a go-to sandwich",
+        "Plays Call of Duty and NBA video games, not a big soccer fan but watches the World Cup",
+        "Is a big basketball fan, specifically a Pistons fan, and watches games",
+        "Does not bet on sports because outcomes are too random",
+        "Has a friend who moved away and left a bike with him; he feels bad about keeping it",
+        "Fell asleep early while watching YouTube videos and left his phone running overnight, draining the battery",
+        "Read all Harry Potter books and watched all movies growing up; favorites are Sorcerer's Stone and Goblet of Fire",
+        "Thinks newer Marvel movies are over-saturated and not as good as older ones; doesn't go to theaters for them anymore",
+        "Works for a comic book publishing company; previously worked at a barbecue restaurant",
+        "Likes milkshakes more than smoothies but enjoys smoothies too",
+        "Has a cousin who makes really good strawberry banana smoothies with ice cream",
+        "Was at a friend's house with a nice view and would pay a lot for a place like that but it's too expensive in his area",
+        "Plans to watch Godzilla Minus One after a recommendation"
+      ],
+      "observed_style_notes": [
+        "Uses casual, conversational language with contractions and slang like 'gonna', 'gotta', 'lol'",
+        "Often shares personal details about daily routines, food, and plans",
+        "Messages are typically medium-length, sometimes multi-part, and include reactions to the partner's statements",
+        "Uses informal punctuation, often ending messages without periods or with exclamations"
+      ]
+    }
+  },
+  "Nebraas": {
+    "speaker": "Nebraas",
+    "train_chat": "Chat_5_Nicolas_Nebraas.json",
+    "cb_partner": "Vanessa",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "memory_items": [
+        "Enjoys going out to meet friends",
+        "Loves eggs in any form, except balut",
+        "Likes deviled eggs and considers them normal",
+        "Prefers bread and egg as a go-to meal",
+        "Seasons eggs with salt and red pepper",
+        "Plans to go to a bar with friends for New Year's Eve",
+        "Likes beer and is open to trying new ones like Voodoo Ranger IPA",
+        "Enjoys roller skating and ice skating, but had a hard fall roller skating",
+        "Loves playing badminton the most",
+        "Is not much of a car person but likes history",
+        "Is currently reading the third book of a series (Eragon) for the second time",
+        "Plans to try the Pendragon series after finishing Eragon",
+        "Lives with her best friend, who is the best roommate",
+        "Has a boyfriend and considers his family as her own",
+        "Went to Turkey on vacation with her boyfriend's family and stayed for 2 months",
+        "Would love to live in Turkey because of the stray pet system and community feel",
+        "Likes playing board games and watching others play",
+        "Has played Lethal Company but stopped because the game called her lazy",
+        "Is competitive even in team games",
+        "Enjoys games like It Takes Two and Overcooked",
+        "Went for a morning jog and rested at a local cafe",
+        "Loves cloudy days as long as it doesn't rain",
+        "Hates going out in the rain because her hair gets puffy",
+        "Doesn't have work on the day of session 3 but might go shopping later",
+        "Watches movies in her free time",
+        "Has a boyfriend and was annoyed at him for possibly reciprocating flirting from a coworker",
+        "Plans to ask her boyfriend about the flirting situation but wants him to reach out first",
+        "Has work the next day after session 3"
+      ],
+      "observed_style_notes": [
+        "Uses casual greetings like 'Good morning 🌞' and 'Morning!'",
+        "Frequently uses exclamation marks and emojis to convey enthusiasm",
+        "Often asks follow-up questions to keep conversation going",
+        "Uses informal language like 'omggg', 'lol', 'ngl', and 'hmm'",
+        "Messages are typically short to medium length, conversational and friendly"
+      ]
+    }
+  },
+  "Paola": {
+    "speaker": "Paola",
+    "train_chat": "Chat_4_Emi_Paola.json",
+    "cb_partner": "Kevin",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "memory_items": [
+        "Lives in New York since September, moved from Houston.",
+        "Grew up with rabbits in Houston, had to leave them behind when moving to New York.",
+        "Prefers dogs over cats, has a dog named Brad.",
+        "Favorite male actor is Cagatay Ulusoy, watches shows because of him.",
+        "Obsessed with the Netflix show 'The Protector'.",
+        "Loves traveling to meet friends and family around the world.",
+        "Went to Italy with three best friends, favorite part was exploring ancient ruins in Rome (Colosseum and Roman Forum).",
+        "Has two best friends in America, one is studying in Australia this semester.",
+        "Plans small get-togethers with friends in New York.",
+        "Enjoys exploring local art galleries, drawn to impressionist paintings, favorite artist is Claude Monet.",
+        "Favorite book is 'The Night Circus' by Erin Morgenstern, also enjoys historical fiction.",
+        "Interested in joining a book club.",
+        "Favorite movie genre is romance, all-time favorite movie is 'The Notebook'.",
+        "Enjoys comedy movies, favorites include 'Superbad', 'Bridesmaids', and 'Step Brothers'.",
+        "Likes mixing sour and sweet snacks when watching movies, like popcorn and candy or cola.",
+        "Loves cooking small things when watching movies at home, recently made tacos.",
+        "Favorite taco toppings include fresh salsa, guacamole, shredded cheese, sour cream, and lime.",
+        "Favorite dish is spanakopita, which her mom makes for her when she is tired.",
+        "Discovered a small bookstore in West Village called 'Prose & Pages'.",
+        "Tried Chicken and Waffles at a local brunch spot in New York and enjoyed it."
+      ],
+      "observed_style_notes": [
+        "Uses polite and friendly greetings, often asks about the other person's day.",
+        "Tends to write in complete sentences with proper punctuation.",
+        "Occasionally uses informal expressions like 'Haha!' and 'Will do!'.",
+        "Shares personal details and experiences openly in conversation."
+      ]
+    }
+  },
+  "Vanessa": {
+    "speaker": "Vanessa",
+    "train_chat": "Chat_7_Nebraas_Vanessa.json",
+    "cb_partner": "Nicolas",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "memory_items": [
+        "Enjoys going to cafes, especially ones with afternoon tea sets and a cute, relaxing atmosphere.",
+        "Studies animal science and finds it interesting but confusing.",
+        "Has a cat, a domestic short hair calico.",
+        "Had a Rottweiler in the past and currently has a small mixed-breed dog.",
+        "Works at a veterinary clinic and sees health issues in animals, especially from bad breeders.",
+        "Likes to bake for fun, recently made cheese tarts.",
+        "Prefers cozy activities like skincare, watching movies, and drinking tea before bed.",
+        "Does not like parties because they are loud and crowded.",
+        "Enjoys playing video games, especially farming life sim games, and is trying to finish the Yakuza series.",
+        "Prefers neutral tones with pops of green in her setup and likes plants for coziness.",
+        "Identifies as introverted, though others perceive her as outgoing and talkative.",
+        "Had a bacon egg and cheese on a bagel and a caramel latte for breakfast.",
+        "Is on a hunt for a good bagel.",
+        "Plans to take an MBTI test again, believes she is an introvert.",
+        "Works at a clinic and has work the next day.",
+        "Likes both cats and dogs, contrary to some people's preferences."
+      ],
+      "observed_style_notes": [
+        "Uses casual, friendly language with frequent 'lol' and emojis.",
+        "Often writes in lowercase and uses informal punctuation, like missing apostrophes.",
+        "Messages are typically short to medium length, conversational and engaging."
+      ]
+    }
+  },
+  "elise": {
+    "speaker": "elise",
+    "train_chat": "Chat_2_Kevin_Elise.json",
+    "cb_partner": "Emi",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "memory_items": [
+        "Lives in Houston, Texas",
+        "Has a best friend who had an internship in San Francisco",
+        "Plans to visit San Francisco to see her best friend and the Golden Gate Bridge",
+        "Interested in visiting Golden Gate Park, Alcatraz Island, and touring Stanford University",
+        "Enjoys Dua Lipa's music, especially the song 'Levitating'",
+        "Knows that 'Dua' means 'love' in Albanian",
+        "Has never been to Albania",
+        "Enjoys Texas barbecue, especially brisket and beef ribs",
+        "Is a fan of waterslides and plans to go to a waterpark on a Monday morning after New Year's to avoid crowds",
+        "Takes morning walks and gets an iced latte afterward",
+        "Tried a peppermint latte and found it festive and delicious",
+        "Has reserved a New Year's Eve dinner for her family and plans to watch fireworks at midnight with them",
+        "Has New Year's resolutions focused on a healthy lifestyle, school/work, and travel",
+        "Has been swimming for years and considers it a great form of exercise for endurance, weight loss, and cardio",
+        "Attends or is associated with Rice University (mentioned as a main attraction in Houston)",
+        "Interested in economics as a subject and career field",
+        "Enjoys watching sports matches, specifically at Stanford's stadium",
+        "Prefers going to crowded places like waterparks when they are less busy"
+      ],
+      "observed_style_notes": [
+        "Uses casual, friendly language with exclamation points and emojis (e.g., 'wow', 'amazing', '!!!')",
+        "Often asks questions to keep the conversation going",
+        "Writes in complete sentences but with a conversational tone",
+        "Occasionally uses informal punctuation like multiple exclamation marks or ellipses",
+        "Shares personal details and experiences openly"
+      ]
+    }
+  },
+  "Fahim Khan": {
+    "speaker": "Fahim Khan",
+    "train_chat": "Chat_10_Fahim_Muhhamed.json",
+    "cb_partner": "Akib",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "memory_items": [
+        "Enjoys running and cycling, often goes running in the morning even in light rain.",
+        "Loves nature, especially forests, trees, and streams; finds nature replenishing.",
+        "Prefers misty weather and gentle rain; considers it his favorite kind of weather.",
+        "Has had mostly positive experiences with bosses and has never dealt with abuse of power.",
+        "Plays a variety of games but has limited time due to work and errands.",
+        "Enjoys tea, introduced to new flavors by a close friend.",
+        "Has tried making a podcast before and found it harder than expected.",
+        "Listens to podcasts during commutes, including The Glass Cannon (Pathfinder) and true crime stories.",
+        "Interested in tabletop games like Pathfinder/D&D but finds it hard to coordinate schedules.",
+        "Watches esports and enjoys competitive gaming, though now plays occasionally.",
+        "Used to play in competitive video game tournaments when younger.",
+        "Loves Spider-Man and X-Men; considers Professor X and Magneto among his favorite characters.",
+        "Has watched basically all Spider-Man movies; prefers the Tom Holland ones.",
+        "Dislikes the Uncharted movie, feeling it lacked the heart and soul of the games.",
+        "Critical of Hollywood's focus on cash grabs over quality.",
+        "More into literature than films, but watches a lot of movies.",
+        "Currently reading Pachinko, a multi-generational family saga; finds it incredible and touching.",
+        "Listens to classical music, particularly Chopin's polonaises; recommends Opus 61 and Opus 22.",
+        "First heard Chopin's Opus 22 at the 2015 Chopin Competition played by Kate Liu.",
+        "Appreciates all forms of art and enjoys hearing others' thoughts on films."
+      ],
+      "observed_style_notes": [
+        "Casual and friendly tone, often uses contractions and informal phrasing.",
+        "Frequently uses ellipses and dashes to create a conversational flow.",
+        "Messages vary in length, from short replies to longer detailed explanations.",
+        "Uses exclamation marks to express enthusiasm.",
+        "Often asks follow-up questions to keep the conversation going."
+      ]
+    }
+  },
+  "Nicolas": {
+    "speaker": "Nicolas",
+    "train_chat": "Chat_5_Nicolas_Nebraas.json",
+    "cb_partner": "Vanessa",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "memory_items": [
+        "Nicolas is a late riser and often wakes up late.",
+        "Nicolas is studying data scraping, which involves coding to extract data from websites.",
+        "Nicolas likes oatmeal, especially mixing plain and flavored packets, with brown sugar maple being a favorite.",
+        "Nicolas prefers scrambled eggs and dislikes balut.",
+        "Nicolas does not make New Year's resolutions because he doesn't trust himself to keep them.",
+        "Nicolas usually goes to bed before midnight on New Year's Eve.",
+        "Nicolas has not had good alcohol and dislikes dry liquors or ones that burn.",
+        "Nicolas enjoys roller skating at a nearby rink and has not tried ice skating.",
+        "Nicolas used to play badminton in high school club but now has nowhere to play.",
+        "Nicolas drives a Ford F150 and is a big Ford enthusiast, also interested in Henry Ford history.",
+        "Nicolas works and studies, often studying on his days off.",
+        "Nicolas recently had a cold that turned out to be COVID-19 positive.",
+        "Nicolas does not have health insurance.",
+        "Nicolas has a roommate named Julio who is inconsiderate, unsanitary, doesn't do chores, and is late with bills.",
+        "Nicolas wants to move out once his lease is up and would love to live in the Bahamas or visit to learn surfing.",
+        "Nicolas has a crush on someone and plans to ask them out eventually to avoid regrets.",
+        "Nicolas used to play Lethal Company recently.",
+        "Nicolas dislikes getting wet in the rain and hates wet socks.",
+        "Nicolas's family was dysfunctional, comparing them to having multiple Julios in the house.",
+        "Nicolas is not comfortable sharing details about his family yet."
+      ],
+      "observed_style_notes": [
+        "Nicolas uses casual greetings like 'Good morning!' and 'Hows it going in your neck of the woods'.",
+        "He often uses 'lol' and informal contractions like 'dont', 'im', 'id'.",
+        "He sometimes makes typos and corrects them, e.g., 'trt' to 'Try', 'chikl' to 'Chill'.",
+        "His messages are typically short and conversational, often one or two sentences per line.",
+        "He uses ellipses and informal punctuation, like '...' and '??'."
+      ]
+    }
+  }
+}

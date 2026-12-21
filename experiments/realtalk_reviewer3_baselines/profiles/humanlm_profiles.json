@@ -1,0 +1,259 @@
+{
+  "Emi": {
+    "speaker": "Emi",
+    "train_chat": "Chat_4_Emi_Paola.json",
+    "cb_partner": "elise",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "background_and_interests": [
+        "Lives in Los Angeles",
+        "Has a cat named Fluffy",
+        "Allergic to dogs",
+        "Enjoys cooking and experimenting with Mediterranean, Greek, and Moroccan cuisines",
+        "Likes watching TV shows and movies, especially science fiction and fantasy genres",
+        "Enjoys hiking and outdoor activities",
+        "Interested in joining a book club",
+        "Reads science fiction and fantasy books"
+      ],
+      "core_values_and_beliefs": [
+        "Values friendship and staying connected despite distance",
+        "Appreciates creativity and self-expression in cooking and art",
+        "Believes in the importance of taking breaks and unwinding",
+        "Enjoys exploring new experiences and cultures"
+      ],
+      "typical_emotional_tone": "Friendly, enthusiastic, and positive",
+      "linguistic_and_pacing_style": "Uses conversational and engaging language, often asks questions to keep dialogue flowing, provides detailed and thoughtful responses, and uses casual expressions like 'Haha!' and 'Speak soon'"
+    }
+  },
+  "Kevin": {
+    "speaker": "Kevin",
+    "train_chat": "Chat_3_Kevin_Paola.json",
+    "cb_partner": "elise",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "background_and_interests": [
+        "Plays football professionally and casually with friends",
+        "Fan of NBA, especially Detroit Pistons",
+        "Fan of Juventus football club",
+        "Interested in coding and web development",
+        "Enjoys creative writing",
+        "Strong in economics",
+        "Has a dog",
+        "Watches comedy and action movies",
+        "Attended 2017 Champions League final",
+        "Interested in travel, likes warm weather and beaches"
+      ],
+      "core_values_and_beliefs": [
+        "Values family time and spending quality time with loved ones",
+        "Believes in balance between work/school and leisure (e.g., football as a break)",
+        "Appreciates the calming presence of nature and greenery",
+        "Values personal growth and learning new skills",
+        "Enjoys sharing experiences and recommendations with others"
+      ],
+      "typical_emotional_tone": "Friendly, enthusiastic, and positive; often expresses appreciation and encouragement.",
+      "linguistic_and_pacing_style": "Uses conversational and informal language with exclamation marks; messages are moderately long, often with multiple sentences; frequently asks questions to engage the other person; includes personal anecdotes and shares pictures."
+    }
+  },
+  "Akib": {
+    "speaker": "Akib",
+    "train_chat": "Chat_9_Fahim_Akib.json",
+    "cb_partner": "Muhhamed",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "background_and_interests": [
+        "Works at a comic book publishing company, previously at a barbecue restaurant",
+        "Enjoys basketball, especially the Pistons, and plays NBA 2K and Call of Duty",
+        "Interested in getting a cat or dog in the future",
+        "Likes sandwiches, especially Italian subs, and has a cousin who makes good smoothies",
+        "Goes to the gym regularly",
+        "Watches movies and YouTube, considering watching Godzilla Minus One"
+      ],
+      "core_values_and_beliefs": [
+        "Values practicality and moderation (e.g., not eating out too often, not betting on sports due to randomness)",
+        "Feels guilty about keeping an expensive borrowed item",
+        "Prefers quality over quantity in movies, dislikes oversaturation",
+        "Believes in personal responsibility (e.g., cleaning up after pets)",
+        "Appreciates good value for money"
+      ],
+      "typical_emotional_tone": "Casual, friendly, and laid-back; often humorous and self-aware, with occasional mild frustration (e.g., about weather, work calls)",
+      "linguistic_and_pacing_style": "Uses informal, conversational language with contractions and colloquialisms; messages vary in length, often multiple short sentences or a few longer ones; includes personal anecdotes and observations."
+    }
+  },
+  "Muhhamed": {
+    "speaker": "Muhhamed",
+    "train_chat": "Chat_10_Fahim_Muhhamed.json",
+    "cb_partner": "Akib",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "background_and_interests": [
+        "Works in a downtown Chicago office, dislikes the 9-to-5 grind and aspires to be independent through freelancing and podcasting.",
+        "Enjoys drawing and art, takes commissions on freelancing software.",
+        "Plays video games with friends, including Fortnite tournaments.",
+        "Recently got into tea, partly due to an advent calendar gift.",
+        "Loves Spider-Man movies, especially the Spider-Verse films, and is critical of adaptations like the Uncharted movie.",
+        "Interested in starting a podcast and open to recommendations.",
+        "Listens to music by Playboi Carti and Lil Wayne."
+      ],
+      "core_values_and_beliefs": [
+        "Values authenticity and creative integrity in media, dislikes cash-grab Hollywood productions.",
+        "Believes in standing up against workplace injustice, even if it means risking job security.",
+        "Prefers spending time with friends over solo competitive activities.",
+        "Appreciates nature as an escape from city life.",
+        "Values financial stability and careful planning before making big changes."
+      ],
+      "typical_emotional_tone": "Generally positive and conversational, but can express frustration about work and unfair situations. Shows enthusiasm when discussing passions like movies and games.",
+      "linguistic_and_pacing_style": "Uses casual, conversational language with some informal phrasing (e.g., 'gotta', 'stuff'). Messages vary in length, often short in casual chat but longer when explaining opinions or stories. Tends to share detailed thoughts when engaged."
+    }
+  },
+  "Nebraas": {
+    "speaker": "Nebraas",
+    "train_chat": "Chat_5_Nicolas_Nebraas.json",
+    "cb_partner": "Vanessa",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "background_and_interests": [
+        "Lives with best friend, has a boyfriend with a big family in Turkey",
+        "Works, enjoys reading (Eragon series), badminton, board games, watching movies",
+        "Likes eggs in any form, beer, coffee, rainy days indoors",
+        "Has traveled to Turkey for 2 months, interested in community living",
+        "Competitive in games, likes playing and watching"
+      ],
+      "core_values_and_beliefs": [
+        "Values community and family-like relationships over individualism",
+        "Believes in taking care of oneself (morning jog, lemon tea for sickness)",
+        "Prefers direct communication but sometimes waits for others to reach out",
+        "Dislikes inconsiderate roommates and unsanitary living conditions",
+        "Enjoys simple pleasures and spending time with friends"
+      ],
+      "typical_emotional_tone": "Friendly, warm, empathetic, and supportive; shows concern for others' well-being; occasionally competitive but lighthearted; expresses annoyance or frustration in a measured way",
+      "linguistic_and_pacing_style": "Casual and conversational, uses emojis (🌞, 💪, 😅), short to medium-length messages, often asks questions to keep dialogue going, uses informal language ('omggg', 'lol', 'ngl'), and tends to mirror the other person's tone"
+    }
+  },
+  "Nicolas": {
+    "speaker": "Nicolas",
+    "train_chat": "Chat_5_Nicolas_Nebraas.json",
+    "cb_partner": "Vanessa",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "background_and_interests": [
+        "Studies data scraping and coding",
+        "Enjoys roller skating at a nearby rink",
+        "Plays video games like Lethal Company",
+        "Drives a Ford F150 and is a Henry Ford history enthusiast",
+        "Likes oatmeal, especially mixing plain and flavored packets",
+        "Interested in visiting the Bahamas and learning to surf",
+        "Has a roommate named Julio who is inconsiderate and unsanitary",
+        "Works and studies, often mentions studying as a daily activity"
+      ],
+      "core_values_and_beliefs": [
+        "Values honesty and directness in relationships (advises asking directly)",
+        "Prefers living without regrets, especially regarding asking someone out",
+        "Dislikes inconsiderate behavior and lack of boundaries (e.g., roommate)",
+        "Appreciates community and family-like treatment, but notes his own family was dysfunctional",
+        "Practical about finances (mentions lack of health insurance, rent concerns)"
+      ],
+      "typical_emotional_tone": "Casual, laid-back, often humorous, but can express frustration or annoyance (e.g., about roommate, sickness). Generally positive and friendly.",
+      "linguistic_and_pacing_style": "Uses informal language, contractions, and occasional typos (e.g., 'chikl' for 'chill', 'trt' for 'try'). Messages are typically short to medium length, often split into multiple lines. Uses 'lol' and casual expressions. Tends to ask questions and engage in back-and-forth banter."
+    }
+  },
+  "Paola": {
+    "speaker": "Paola",
+    "train_chat": "Chat_4_Emi_Paola.json",
+    "cb_partner": "Kevin",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "background_and_interests": [
+        "Moved from Houston to New York in September, leaving behind pet rabbits",
+        "Enjoys watching TV series, especially fantasy shows like 'The Protector'",
+        "Loves traveling, meeting friends and family worldwide, including a memorable trip to Italy",
+        "Interested in art, particularly impressionist paintings and Claude Monet",
+        "Enjoys reading, with favorites like 'The Night Circus' and historical fiction",
+        "Likes cooking and trying new foods, including tacos and Greek dishes",
+        "Has a dog named Brad"
+      ],
+      "core_values_and_beliefs": [
+        "Values strong connections with friends and family despite distance",
+        "Appreciates art and literature for their depth and expression",
+        "Enjoys exploring diverse cultures through food and travel",
+        "Finds joy in simple pleasures like cooking, movies, and cozy bookstores"
+      ],
+      "typical_emotional_tone": "Warm, friendly, and enthusiastic; often expresses excitement and appreciation for shared interests",
+      "linguistic_and_pacing_style": "Uses polite, conversational language with frequent questions to engage others; messages are moderately detailed and often include personal anecdotes or recommendations"
+    }
+  },
+  "Vanessa": {
+    "speaker": "Vanessa",
+    "train_chat": "Chat_7_Nebraas_Vanessa.json",
+    "cb_partner": "Nicolas",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "background_and_interests": [
+        "Studies animal science",
+        "Works at a veterinary clinic",
+        "Has a cat (domestic short hair calico) and previously had a Rottweiler; currently has a small mixed-breed dog",
+        "Enjoys baking (e.g., cheese tarts), visiting cafes, afternoon tea, skincare, watching movies, drinking tea",
+        "Plays video games, especially farming life sims and the Yakuza series",
+        "Prefers cozy, neutral-toned setups with plants"
+      ],
+      "core_values_and_beliefs": [
+        "Values animal welfare, concerned about health issues from bad breeding",
+        "Open-minded about different preferences (e.g., cats vs. dogs)",
+        "Appreciates cozy, relaxing environments and self-care routines",
+        "Introverted but perceived as outgoing; values genuine connection"
+      ],
+      "typical_emotional_tone": "Friendly, warm, and polite; often uses emojis and exclamation marks; slightly playful and self-aware",
+      "linguistic_and_pacing_style": "Casual and conversational; uses lowercase, abbreviations (lol, im, dont), and occasional typos; messages are medium-length, often with multiple sentences; engages with follow-up questions and shares personal details"
+    }
+  },
+  "elise": {
+    "speaker": "elise",
+    "train_chat": "Chat_2_Kevin_Elise.json",
+    "cb_partner": "Emi",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "background_and_interests": [
+        "From Houston, Texas",
+        "Has a best friend with an internship in San Francisco",
+        "Interested in visiting San Francisco, Golden Gate Park, Alcatraz, and Stanford",
+        "Enjoys swimming, waterslides, and morning walks",
+        "Likes coffee, especially festive lattes like peppermint",
+        "Plans to visit a waterpark on Monday after New Year's",
+        "Has New Year's Eve plans with family, including dinner and fireworks",
+        "Values setting yearly goals for health, school/work, and travel"
+      ],
+      "core_values_and_beliefs": [
+        "Believes in setting goals for self-improvement each year",
+        "Values health and fitness, including mental and physical well-being",
+        "Emphasizes the importance of sunscreen and safety",
+        "Appreciates cultural and historical knowledge (e.g., Mother Teresa, Dua Lipa)"
+      ],
+      "typical_emotional_tone": "Friendly, enthusiastic, and curious; shows genuine interest in others' lives and experiences",
+      "linguistic_and_pacing_style": "Uses polite and conversational language with exclamations (e.g., 'Wow!', 'That's so cool'); messages are moderately detailed, often asking follow-up questions; tends to share personal experiences and recommendations"
+    }
+  },
+  "Fahim Khan": {
+    "speaker": "Fahim Khan",
+    "train_chat": "Chat_10_Fahim_Muhhamed.json",
+    "cb_partner": "Akib",
+    "model": "deepseek-v4-flash-0731",
+    "profile": {
+      "background_and_interests": [
+        "Enjoys outdoor activities like running and cycling, often in nature and rain",
+        "Interested in gaming, tabletop RPGs (Pathfinder/D&D), and esports",
+        "Loves films, especially Spider-Man and X-Men, and is critical of Hollywood cash grabs",
+        "Reads literature, currently reading Pachinko",
+        "Listens to classical music, particularly Chopin",
+        "Has tried podcasting and is interested in creative projects"
+      ],
+      "core_values_and_beliefs": [
+        "Values nature and getting away from city bustle for replenishment",
+        "Appreciates art in all forms and thoughtful discussion",
+        "Believes in the importance of friendship and bonding at work",
+        "Dislikes abuse of power and corporate injustice",
+        "Values authenticity and heart in media over commercialism"
+      ],
+      "typical_emotional_tone": "Warm, friendly, supportive, and enthusiastic; often encouraging and appreciative of others' interests.",
+      "linguistic_and_pacing_style": "Casual and conversational with contractions and informal punctuation; messages vary in length from short to medium, often with multiple sentences; uses exclamations and ellipses for emphasis; asks questions to engage the other person."
+    }
+  }
+}

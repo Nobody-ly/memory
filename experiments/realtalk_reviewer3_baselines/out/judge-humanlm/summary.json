@@ -1,0 +1,14 @@
+{
+  "reflectiveness_accuracy": {
+    "mean": 0.5982552494084376,
+    "std_n1": 0.09554845850946563
+  },
+  "grounding_accuracy": {
+    "mean": 0.48858366031203143,
+    "std_n1": 0.12263266297453347
+  },
+  "empathy_absolute_difference": {
+    "mean": 1.7876110664756488,
+    "std_n1": 0.25709944548819996
+  }
+}

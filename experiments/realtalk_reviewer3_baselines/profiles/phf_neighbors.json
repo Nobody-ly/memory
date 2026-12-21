@@ -1,0 +1,142 @@
+{
+  "Emi": [
+    {
+      "speaker": "Kevin",
+      "cosine": 0.9052
+    },
+    {
+      "speaker": "Vanessa",
+      "cosine": 0.875
+    },
+    {
+      "speaker": "Nebraas",
+      "cosine": 0.87
+    }
+  ],
+  "Nicolas": [
+    {
+      "speaker": "Kevin",
+      "cosine": 0.8415
+    },
+    {
+      "speaker": "Emi",
+      "cosine": 0.8394
+    },
+    {
+      "speaker": "Fahim Khan",
+      "cosine": 0.8308
+    }
+  ],
+  "Kevin": [
+    {
+      "speaker": "Emi",
+      "cosine": 0.9052
+    },
+    {
+      "speaker": "Akib",
+      "cosine": 0.8883
+    },
+    {
+      "speaker": "Fahim Khan",
+      "cosine": 0.8744
+    }
+  ],
+  "Akib": [
+    {
+      "speaker": "Kevin",
+      "cosine": 0.8883
+    },
+    {
+      "speaker": "Fahim Khan",
+      "cosine": 0.8569
+    },
+    {
+      "speaker": "Nebraas",
+      "cosine": 0.8564
+    }
+  ],
+  "Muhhamed": [
+    {
+      "speaker": "Paola",
+      "cosine": 0.8603
+    },
+    {
+      "speaker": "Kevin",
+      "cosine": 0.84
+    },
+    {
+      "speaker": "Fahim Khan",
+      "cosine": 0.8391
+    }
+  ],
+  "Nebraas": [
+    {
+      "speaker": "Emi",
+      "cosine": 0.87
+    },
+    {
+      "speaker": "Akib",
+      "cosine": 0.8564
+    },
+    {
+      "speaker": "Fahim Khan",
+      "cosine": 0.8479
+    }
+  ],
+  "Paola": [
+    {
+      "speaker": "Emi",
+      "cosine": 0.8637
+    },
+    {
+      "speaker": "Fahim Khan",
+      "cosine": 0.8624
+    },
+    {
+      "speaker": "Muhhamed",
+      "cosine": 0.8603
+    }
+  ],
+  "Vanessa": [
+    {
+      "speaker": "Emi",
+      "cosine": 0.875
+    },
+    {
+      "speaker": "Nebraas",
+      "cosine": 0.8693
+    },
+    {
+      "speaker": "Kevin",
+      "cosine": 0.8385
+    }
+  ],
+  "elise": [
+    {
+      "speaker": "Kevin",
+      "cosine": 0.855
+    },
+    {
+      "speaker": "Nicolas",
+      "cosine": 0.8095
+    },
+    {
+      "speaker": "Vanessa",
+      "cosine": 0.803
+    }
+  ],
+  "Fahim Khan": [
+    {
+      "speaker": "Kevin",
+      "cosine": 0.8744
+    },
+    {
+      "speaker": "Emi",
+      "cosine": 0.87
+    },
+    {
+      "speaker": "Paola",
+      "cosine": 0.8624
+    }
+  ]
+}

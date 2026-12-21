@@ -1,0 +1,1024 @@
+{
+  "methods": {
+    "memory": {
+      "n_messages": 519,
+      "n_speakers": 10,
+      "macro": {
+        "Lexical": 0.14276212981687075,
+        "Semantic": 0.8495128907236736,
+        "Reflective": 0.6321337085930966,
+        "Grounding": 0.5155092726149257,
+        "Sentiment": 0.6672632593551987,
+        "Emotion": 0.568192842523339,
+        "Intimacy": 0.07314643004829767,
+        "Empathy": 1.4903542553353384
+      },
+      "std_n1": {
+        "Lexical": 0.026447700563141684,
+        "Semantic": 0.009856563796892972,
+        "Reflective": 0.0933759983153429,
+        "Grounding": 0.09832191959123564,
+        "Sentiment": 0.19996569149275054,
+        "Emotion": 0.22832261011861613,
+        "Intimacy": 0.014093870202227248,
+        "Empathy": 0.2646104963170896
+      },
+      "per_speaker": {
+        "Akib": {
+          "Lexical": 0.13884594594594596,
+          "Semantic": 0.8436297436018247,
+          "Reflective": 0.6216216216216216,
+          "Grounding": 0.43243243243243246,
+          "Sentiment": 0.5945945945945946,
+          "Emotion": 0.40540540540540543,
+          "Intimacy": 0.049855429377104785,
+          "Empathy": 1.3513513513513513
+        },
+        "Emi": {
+          "Lexical": 0.1824945945945946,
+          "Semantic": 0.8680298070649843,
+          "Reflective": 0.6486486486486487,
+          "Grounding": 0.6486486486486487,
+          "Sentiment": 0.8648648648648649,
+          "Emotion": 0.8918918918918919,
+          "Intimacy": 0.05368067525528573,
+          "Empathy": 1.5405405405405406
+        },
+        "Fahim Khan": {
+          "Lexical": 0.1227875,
+          "Semantic": 0.8464730083942413,
+          "Reflective": 0.5,
+          "Grounding": 0.55,
+          "Sentiment": 0.625,
+          "Emotion": 0.475,
+          "Intimacy": 0.07264736331999302,
+          "Empathy": 1.925
+        },
+        "Kevin": {
+          "Lexical": 0.136676,
+          "Semantic": 0.8479033136367797,
+          "Reflective": 0.68,
+          "Grounding": 0.56,
+          "Sentiment": 0.88,
+          "Emotion": 0.76,
+          "Intimacy": 0.06621647715568542,
+          "Empathy": 1.48
+        },
+        "Muhhamed": {
+          "Lexical": 0.11332702702702703,
+          "Semantic": 0.8391075343699068,
+          "Reflective": 0.4594594594594595,
+          "Grounding": 0.32432432432432434,
+          "Sentiment": 0.3783783783783784,
+          "Emotion": 0.32432432432432434,
+          "Intimacy": 0.07647617986878834,
+          "Empathy": 1.945945945945946
+        },
+        "Nebraas": {
+          "Lexical": 0.16204509803921568,
+          "Semantic": 0.8485474434553408,
+          "Reflective": 0.6862745098039216,
+          "Grounding": 0.45098039215686275,
+          "Sentiment": 0.7058823529411765,
+          "Emotion": 0.5686274509803921,
+          "Intimacy": 0.06720979131904303,
+          "Empathy": 1.4705882352941178
+        },
+        "Nicolas": {
+          "Lexical": 0.09975641025641026,
+          "Semantic": 0.8372746074301565,
+          "Reflective": 0.6923076923076923,
+          "Grounding": 0.5641025641025641,
+          "Sentiment": 0.38461538461538464,
+          "Emotion": 0.27350427350427353,
+          "Intimacy": 0.09245127464970972,
+          "Empathy": 1.2991452991452992
+        },
+        "Paola": {
+          "Lexical": 0.1753695652173913,
+          "Semantic": 0.8617661465769229,
+          "Reflective": 0.6086956521739131,
+          "Grounding": 0.5652173913043478,
+          "Sentiment": 0.8695652173913043,
+          "Emotion": 0.8260869565217391,
+          "Intimacy": 0.0883348752623019,
+          "Empathy": 1.1304347826086956
+        },
+        "Vanessa": {
+          "Lexical": 0.14286637931034482,
+          "Semantic": 0.8452723349990516,
+          "Reflective": 0.646551724137931,
+          "Grounding": 0.4482758620689655,
+          "Sentiment": 0.5086206896551724,
+          "Emotion": 0.3793103448275862,
+          "Intimacy": 0.08298335975871005,
+          "Empathy": 1.4827586206896552
+        },
+        "elise": {
+          "Lexical": 0.15345277777777777,
+          "Semantic": 0.857124967707528,
+          "Reflective": 0.7777777777777778,
+          "Grounding": 0.6111111111111112,
+          "Sentiment": 0.8611111111111112,
+          "Emotion": 0.7777777777777778,
+          "Intimacy": 0.08160887451635467,
+          "Empathy": 1.2777777777777777
+        }
+      },
+      "family": "Memory-Based User Modeling",
+      "label": "Memory"
+    },
+    "rag": {
+      "n_messages": 519,
+      "n_speakers": 10,
+      "macro": {
+        "Lexical": 0.1560838776634175,
+        "Semantic": 0.8536850299672187,
+        "Reflective": 0.6310464746632839,
+        "Grounding": 0.5404327168383523,
+        "Sentiment": 0.663903630366546,
+        "Emotion": 0.5498307614771147,
+        "Intimacy": 0.07036868584346957,
+        "Empathy": 1.4391329291124688
+      },
+      "std_n1": {
+        "Lexical": 0.03314709670699064,
+        "Semantic": 0.011121037338050466,
+        "Reflective": 0.09392517456579681,
+        "Grounding": 0.08193186683005069,
+        "Sentiment": 0.1943313991423355,
+        "Emotion": 0.1982892212533294,
+        "Intimacy": 0.012742954158595499,
+        "Empathy": 0.17173908984468594
+      },
+      "per_speaker": {
+        "Akib": {
+          "Lexical": 0.17337027027027027,
+          "Semantic": 0.8494345690753009,
+          "Reflective": 0.5945945945945946,
+          "Grounding": 0.5405405405405406,
+          "Sentiment": 0.6486486486486487,
+          "Emotion": 0.5135135135135135,
+          "Intimacy": 0.0498530546555648,
+          "Empathy": 1.162162162162162
+        },
+        "Emi": {
+          "Lexical": 0.18904054054054054,
+          "Semantic": 0.8717112943932817,
+          "Reflective": 0.5405405405405406,
+          "Grounding": 0.7027027027027027,
+          "Sentiment": 0.8648648648648649,
+          "Emotion": 0.8108108108108109,
+          "Intimacy": 0.06867832428700216,
+          "Empathy": 1.5945945945945945
+        },
+        "Fahim Khan": {
+          "Lexical": 0.1308425,
+          "Semantic": 0.8528345555067063,
+          "Reflective": 0.6,
+          "Grounding": 0.475,
+          "Sentiment": 0.55,
+          "Emotion": 0.6,
+          "Intimacy": 0.061959875747561455,
+          "Empathy": 1.5
+        },
+        "Kevin": {
+          "Lexical": 0.172848,
+          "Semantic": 0.8536349129676819,
+          "Reflective": 0.76,
+          "Grounding": 0.56,
+          "Sentiment": 0.88,
+          "Emotion": 0.68,
+          "Intimacy": 0.0615669521689415,
+          "Empathy": 1.48
+        },
+        "Muhhamed": {
+          "Lexical": 0.1358864864864865,
+          "Semantic": 0.8505900566642349,
+          "Reflective": 0.5135135135135135,
+          "Grounding": 0.5135135135135135,
+          "Sentiment": 0.40540540540540543,
+          "Emotion": 0.21621621621621623,
+          "Intimacy": 0.06019611475435463,
+          "Empathy": 1.6486486486486487
+        },
+        "Nebraas": {
+          "Lexical": 0.1633529411764706,
+          "Semantic": 0.8500607072138319,
+          "Reflective": 0.6862745098039216,
+          "Grounding": 0.43137254901960786,
+          "Sentiment": 0.6078431372549019,
+          "Emotion": 0.5294117647058824,
+          "Intimacy": 0.06776584129707486,
+          "Empathy": 1.588235294117647
+        },
+        "Nicolas": {
+          "Lexical": 0.09734786324786325,
+          "Semantic": 0.8348694025960743,
+          "Reflective": 0.6068376068376068,
+          "Grounding": 0.47863247863247865,
+          "Sentiment": 0.4358974358974359,
+          "Emotion": 0.3076923076923077,
+          "Intimacy": 0.08482109010219574,
+          "Empathy": 1.3162393162393162
+        },
+        "Paola": {
+          "Lexical": 0.21238695652173914,
+          "Semantic": 0.8691769993823507,
+          "Reflective": 0.5652173913043478,
+          "Grounding": 0.6086956521739131,
+          "Sentiment": 0.9130434782608695,
+          "Emotion": 0.7391304347826086,
+          "Intimacy": 0.07850868416869122,
+          "Empathy": 1.434782608695652
+        },
+        "Vanessa": {
+          "Lexical": 0.13404655172413793,
+          "Semantic": 0.8436490276764179,
+          "Reflective": 0.6379310344827587,
+          "Grounding": 0.4827586206896552,
+          "Sentiment": 0.5,
+          "Emotion": 0.3793103448275862,
+          "Intimacy": 0.07942108527339738,
+          "Empathy": 1.5
+        },
+        "elise": {
+          "Lexical": 0.15171666666666667,
+          "Semantic": 0.8608887741963068,
+          "Reflective": 0.8055555555555556,
+          "Grounding": 0.6111111111111112,
+          "Sentiment": 0.8333333333333334,
+          "Emotion": 0.7222222222222222,
+          "Intimacy": 0.09091583597991201,
+          "Empathy": 1.1666666666666667
+        }
+      },
+      "family": "Memory-Based User Modeling",
+      "label": "RAG"
+    },
+    "phf": {
+      "n_messages": 519,
+      "n_speakers": 10,
+      "macro": {
+        "Lexical": 0.15478703064567956,
+        "Semantic": 0.8521601009090762,
+        "Reflective": 0.6330042903622585,
+        "Grounding": 0.4704060703332244,
+        "Sentiment": 0.6845787618603564,
+        "Emotion": 0.5514329567208569,
+        "Intimacy": 0.06887400043605969,
+        "Empathy": 1.584040301096038
+      },
+      "std_n1": {
+        "Lexical": 0.035692513433669866,
+        "Semantic": 0.011748275595282683,
+        "Reflective": 0.11991506698620275,
+        "Grounding": 0.1267385874825938,
+        "Sentiment": 0.20010946902525248,
+        "Emotion": 0.2198134825390717,
+        "Intimacy": 0.014247320392671204,
+        "Empathy": 0.10386357495009817
+      },
+      "per_speaker": {
+        "Akib": {
+          "Lexical": 0.16493243243243244,
+          "Semantic": 0.8488533158560057,
+          "Reflective": 0.5945945945945946,
+          "Grounding": 0.40540540540540543,
+          "Sentiment": 0.5945945945945946,
+          "Emotion": 0.3783783783783784,
+          "Intimacy": 0.04589018749224173,
+          "Empathy": 1.5405405405405406
+        },
+        "Emi": {
+          "Lexical": 0.19123513513513513,
+          "Semantic": 0.8726113084200267,
+          "Reflective": 0.6216216216216216,
+          "Grounding": 0.7297297297297297,
+          "Sentiment": 0.8648648648648649,
+          "Emotion": 0.8378378378378378,
+          "Intimacy": 0.06401889710812955,
+          "Empathy": 1.5945945945945945
+        },
+        "Fahim Khan": {
+          "Lexical": 0.135655,
+          "Semantic": 0.8489442512392997,
+          "Reflective": 0.65,
+          "Grounding": 0.4,
+          "Sentiment": 0.65,
+          "Emotion": 0.425,
+          "Intimacy": 0.0644589887931943,
+          "Empathy": 1.6
+        },
+        "Kevin": {
+          "Lexical": 0.141336,
+          "Semantic": 0.8489349293708801,
+          "Reflective": 0.72,
+          "Grounding": 0.44,
+          "Sentiment": 0.96,
+          "Emotion": 0.72,
+          "Intimacy": 0.05883522301912308,
+          "Empathy": 1.6
+        },
+        "Muhhamed": {
+          "Lexical": 0.1233,
+          "Semantic": 0.8450235144512074,
+          "Reflective": 0.3783783783783784,
+          "Grounding": 0.32432432432432434,
+          "Sentiment": 0.3783783783783784,
+          "Emotion": 0.2702702702702703,
+          "Intimacy": 0.05772109571340922,
+          "Empathy": 1.7837837837837838
+        },
+        "Nebraas": {
+          "Lexical": 0.17848235294117648,
+          "Semantic": 0.8493873967843897,
+          "Reflective": 0.6078431372549019,
+          "Grounding": 0.35294117647058826,
+          "Sentiment": 0.7058823529411765,
+          "Emotion": 0.5490196078431373,
+          "Intimacy": 0.06983021749000923,
+          "Empathy": 1.6274509803921569
+        },
+        "Nicolas": {
+          "Lexical": 0.09765982905982906,
+          "Semantic": 0.834471311324682,
+          "Reflective": 0.6153846153846154,
+          "Grounding": 0.46153846153846156,
+          "Sentiment": 0.47863247863247865,
+          "Emotion": 0.3247863247863248,
+          "Intimacy": 0.08944977265902054,
+          "Empathy": 1.5897435897435896
+        },
+        "Paola": {
+          "Lexical": 0.21741304347826088,
+          "Semantic": 0.8696937716525533,
+          "Reflective": 0.6086956521739131,
+          "Grounding": 0.5652173913043478,
+          "Sentiment": 0.8695652173913043,
+          "Emotion": 0.8260869565217391,
+          "Intimacy": 0.06749781642271124,
+          "Empathy": 1.608695652173913
+        },
+        "Vanessa": {
+          "Lexical": 0.13048706896551723,
+          "Semantic": 0.8443199041588553,
+          "Reflective": 0.6724137931034483,
+          "Grounding": 0.41379310344827586,
+          "Sentiment": 0.4827586206896552,
+          "Emotion": 0.4051724137931034,
+          "Intimacy": 0.08051317069551041,
+          "Empathy": 1.5344827586206897
+        },
+        "elise": {
+          "Lexical": 0.16736944444444443,
+          "Semantic": 0.8593613058328629,
+          "Reflective": 0.8611111111111112,
+          "Grounding": 0.6111111111111112,
+          "Sentiment": 0.8611111111111112,
+          "Emotion": 0.7777777777777778,
+          "Intimacy": 0.09052463496724765,
+          "Empathy": 1.3611111111111112
+        }
+      },
+      "family": "Structured User Modeling",
+      "label": "PHF"
+    },
+    "aum": {
+      "n_messages": 519,
+      "n_speakers": 10,
+      "macro": {
+        "Lexical": 0.14250876595920783,
+        "Semantic": 0.8502679070736312,
+        "Reflective": 0.6124322406995923,
+        "Grounding": 0.4748082001353895,
+        "Sentiment": 0.6636691688805632,
+        "Emotion": 0.5643852856295752,
+        "Intimacy": 0.0719906985313734,
+        "Empathy": 1.5955008175155014
+      },
+      "std_n1": {
+        "Lexical": 0.024210633309317175,
+        "Semantic": 0.011059204919584538,
+        "Reflective": 0.0890021852121217,
+        "Grounding": 0.10718710169184568,
+        "Sentiment": 0.2009593841880017,
+        "Emotion": 0.2296720966101222,
+        "Intimacy": 0.01133244390979999,
+        "Empathy": 0.1620456155100742
+      },
+      "per_speaker": {
+        "Akib": {
+          "Lexical": 0.15271891891891892,
+          "Semantic": 0.8446082521129299,
+          "Reflective": 0.5945945945945946,
+          "Grounding": 0.4864864864864865,
+          "Sentiment": 0.5135135135135135,
+          "Emotion": 0.32432432432432434,
+          "Intimacy": 0.058333442823306936,
+          "Empathy": 1.5135135135135136
+        },
+        "Emi": {
+          "Lexical": 0.17869459459459458,
+          "Semantic": 0.8718609439360129,
+          "Reflective": 0.6486486486486487,
+          "Grounding": 0.7297297297297297,
+          "Sentiment": 0.8648648648648649,
+          "Emotion": 0.8918918918918919,
+          "Intimacy": 0.06410018817798512,
+          "Empathy": 1.4594594594594594
+        },
+        "Fahim Khan": {
+          "Lexical": 0.12987,
+          "Semantic": 0.8510725870728493,
+          "Reflective": 0.625,
+          "Grounding": 0.45,
+          "Sentiment": 0.55,
+          "Emotion": 0.4,
+          "Intimacy": 0.06419929675757885,
+          "Empathy": 1.525
+        },
+        "Kevin": {
+          "Lexical": 0.139344,
+          "Semantic": 0.8483188962936401,
+          "Reflective": 0.76,
+          "Grounding": 0.4,
+          "Sentiment": 0.92,
+          "Emotion": 0.84,
+          "Intimacy": 0.06289935797452927,
+          "Empathy": 1.52
+        },
+        "Muhhamed": {
+          "Lexical": 0.13000810810810812,
+          "Semantic": 0.8475636630444914,
+          "Reflective": 0.4864864864864865,
+          "Grounding": 0.43243243243243246,
+          "Sentiment": 0.40540540540540543,
+          "Emotion": 0.35135135135135137,
+          "Intimacy": 0.0629446468240506,
+          "Empathy": 1.7297297297297298
+        },
+        "Nebraas": {
+          "Lexical": 0.1560156862745098,
+          "Semantic": 0.8460521066890043,
+          "Reflective": 0.7058823529411765,
+          "Grounding": 0.39215686274509803,
+          "Sentiment": 0.6666666666666666,
+          "Emotion": 0.5686274509803921,
+          "Intimacy": 0.0724207446271298,
+          "Empathy": 1.8235294117647058
+        },
+        "Nicolas": {
+          "Lexical": 0.10378803418803419,
+          "Semantic": 0.8342923236708356,
+          "Reflective": 0.5811965811965812,
+          "Grounding": 0.47863247863247865,
+          "Sentiment": 0.49572649572649574,
+          "Emotion": 0.3333333333333333,
+          "Intimacy": 0.08275152386253716,
+          "Empathy": 1.6752136752136753
+        },
+        "Paola": {
+          "Lexical": 0.17928260869565216,
+          "Semantic": 0.863639041133549,
+          "Reflective": 0.4782608695652174,
+          "Grounding": 0.4782608695652174,
+          "Sentiment": 0.9130434782608695,
+          "Emotion": 0.8260869565217391,
+          "Intimacy": 0.09028751176336537,
+          "Empathy": 1.3043478260869565
+        },
+        "Vanessa": {
+          "Lexical": 0.12211293103448276,
+          "Semantic": 0.8397278205074113,
+          "Reflective": 0.5775862068965517,
+          "Grounding": 0.3448275862068966,
+          "Sentiment": 0.47413793103448276,
+          "Emotion": 0.41379310344827586,
+          "Intimacy": 0.08687134112777381,
+          "Empathy": 1.793103448275862
+        },
+        "elise": {
+          "Lexical": 0.13325277777777778,
+          "Semantic": 0.8555434362755882,
+          "Reflective": 0.6666666666666666,
+          "Grounding": 0.5555555555555556,
+          "Sentiment": 0.8333333333333334,
+          "Emotion": 0.6944444444444444,
+          "Intimacy": 0.07509893137547705,
+          "Empathy": 1.6111111111111112
+        }
+      },
+      "family": "Structured User Modeling",
+      "label": "AUM"
+    },
+    "humanlm": {
+      "n_messages": 519,
+      "n_speakers": 10,
+      "macro": {
+        "Lexical": 0.13892174641488314,
+        "Semantic": 0.8472789387059584,
+        "Reflective": 0.5982552494084376,
+        "Grounding": 0.48858366031203143,
+        "Sentiment": 0.6769991698129982,
+        "Emotion": 0.5739482669797954,
+        "Intimacy": 0.0707821922687327,
+        "Empathy": 1.7876110664756488
+      },
+      "std_n1": {
+        "Lexical": 0.030022210865625207,
+        "Semantic": 0.010892402799638629,
+        "Reflective": 0.09554845850946563,
+        "Grounding": 0.12263266297453347,
+        "Sentiment": 0.21504592282267193,
+        "Emotion": 0.23272171503258735,
+        "Intimacy": 0.014082648836910322,
+        "Empathy": 0.25709944548819996
+      },
+      "per_speaker": {
+        "Akib": {
+          "Lexical": 0.15027297297297298,
+          "Semantic": 0.8440073857436309,
+          "Reflective": 0.5945945945945946,
+          "Grounding": 0.4864864864864865,
+          "Sentiment": 0.6486486486486487,
+          "Emotion": 0.32432432432432434,
+          "Intimacy": 0.05671506818081882,
+          "Empathy": 1.7297297297297298
+        },
+        "Emi": {
+          "Lexical": 0.17082162162162162,
+          "Semantic": 0.8666830578365842,
+          "Reflective": 0.6486486486486487,
+          "Grounding": 0.7297297297297297,
+          "Sentiment": 0.8648648648648649,
+          "Emotion": 0.8918918918918919,
+          "Intimacy": 0.06409119311216716,
+          "Empathy": 1.7567567567567568
+        },
+        "Fahim Khan": {
+          "Lexical": 0.121305,
+          "Semantic": 0.844445851445198,
+          "Reflective": 0.65,
+          "Grounding": 0.5,
+          "Sentiment": 0.6,
+          "Emotion": 0.475,
+          "Intimacy": 0.05524861812591553,
+          "Empathy": 1.975
+        },
+        "Kevin": {
+          "Lexical": 0.116988,
+          "Semantic": 0.841477837562561,
+          "Reflective": 0.76,
+          "Grounding": 0.48,
+          "Sentiment": 0.96,
+          "Emotion": 0.92,
+          "Intimacy": 0.06529564946889878,
+          "Empathy": 1.68
+        },
+        "Muhhamed": {
+          "Lexical": 0.13182972972972973,
+          "Semantic": 0.8439796132010382,
+          "Reflective": 0.5945945945945946,
+          "Grounding": 0.40540540540540543,
+          "Sentiment": 0.35135135135135137,
+          "Emotion": 0.43243243243243246,
+          "Intimacy": 0.054144946304527486,
+          "Empathy": 1.864864864864865
+        },
+        "Nebraas": {
+          "Lexical": 0.14982352941176472,
+          "Semantic": 0.8446304739690295,
+          "Reflective": 0.6274509803921569,
+          "Grounding": 0.37254901960784315,
+          "Sentiment": 0.7058823529411765,
+          "Emotion": 0.5490196078431373,
+          "Intimacy": 0.07098286175260357,
+          "Empathy": 1.9607843137254901
+        },
+        "Nicolas": {
+          "Lexical": 0.09990256410256411,
+          "Semantic": 0.8318163548779284,
+          "Reflective": 0.6153846153846154,
+          "Grounding": 0.47863247863247865,
+          "Sentiment": 0.42735042735042733,
+          "Emotion": 0.3076923076923077,
+          "Intimacy": 0.08942226810842498,
+          "Empathy": 1.5299145299145298
+        },
+        "Paola": {
+          "Lexical": 0.19887826086956523,
+          "Semantic": 0.8625962863797727,
+          "Reflective": 0.391304347826087,
+          "Grounding": 0.5652173913043478,
+          "Sentiment": 0.9130434782608695,
+          "Emotion": 0.782608695652174,
+          "Intimacy": 0.07641662462897923,
+          "Empathy": 1.3043478260869565
+        },
+        "Vanessa": {
+          "Lexical": 0.10915689655172414,
+          "Semantic": 0.8380235490100137,
+          "Reflective": 0.5172413793103449,
+          "Grounding": 0.28448275862068967,
+          "Sentiment": 0.46551724137931033,
+          "Emotion": 0.3620689655172414,
+          "Intimacy": 0.09215868913151067,
+          "Empathy": 2.2413793103448274
+        },
+        "elise": {
+          "Lexical": 0.14023888888888889,
+          "Semantic": 0.8551289770338271,
+          "Reflective": 0.5833333333333334,
+          "Grounding": 0.5833333333333334,
+          "Sentiment": 0.8333333333333334,
+          "Emotion": 0.6944444444444444,
+          "Intimacy": 0.08334600387348069,
+          "Empathy": 1.8333333333333333
+        }
+      },
+      "family": "Latent State Modeling",
+      "label": "HumanLM"
+    },
+    "ours": {
+      "n_messages": 519,
+      "n_speakers": 10,
+      "macro": {
+        "Lexical": 0.14216627291820744,
+        "Semantic": 0.8551648220028993,
+        "Reflective": 0.7729407947671022,
+        "Grounding": 0.6204220763838455,
+        "Sentiment": 0.6523280218864926,
+        "Emotion": 0.5199284342277111,
+        "Intimacy": 0.07470394216305196,
+        "Empathy": 1.0841765790090157
+      },
+      "std_n1": {
+        "Lexical": 0.04047828041982645,
+        "Semantic": 0.01324030930535093,
+        "Reflective": 0.0679773680852859,
+        "Grounding": 0.09982896875810604,
+        "Sentiment": 0.18216754828011014,
+        "Emotion": 0.2238609802630164,
+        "Intimacy": 0.009941506129205524,
+        "Empathy": 0.15104133479487672
+      },
+      "per_speaker": {
+        "Akib": {
+          "Lexical": 0.12716756756756756,
+          "Semantic": 0.8494591036358395,
+          "Reflective": 0.7837837837837838,
+          "Grounding": 0.6216216216216216,
+          "Sentiment": 0.6756756756756757,
+          "Emotion": 0.40540540540540543,
+          "Intimacy": 0.06962698375856555,
+          "Empathy": 1
+        },
+        "Emi": {
+          "Lexical": 0.2401135135135135,
+          "Semantic": 0.8837354634259198,
+          "Reflective": 0.8648648648648649,
+          "Grounding": 0.6486486486486487,
+          "Sentiment": 0.8918918918918919,
+          "Emotion": 0.8918918918918919,
+          "Intimacy": 0.07695954836703636,
+          "Empathy": 1.162162162162162
+        },
+        "Fahim Khan": {
+          "Lexical": 0.1224275,
+          "Semantic": 0.849730497598648,
+          "Reflective": 0.775,
+          "Grounding": 0.475,
+          "Sentiment": 0.625,
+          "Emotion": 0.425,
+          "Intimacy": 0.07619273569434881,
+          "Empathy": 1.3
+        },
+        "Kevin": {
+          "Lexical": 0.152748,
+          "Semantic": 0.8572995638847352,
+          "Reflective": 0.76,
+          "Grounding": 0.48,
+          "Sentiment": 0.76,
+          "Emotion": 0.52,
+          "Intimacy": 0.07276080191135406,
+          "Empathy": 1
+        },
+        "Muhhamed": {
+          "Lexical": 0.12663243243243244,
+          "Semantic": 0.8535835855715984,
+          "Reflective": 0.6756756756756757,
+          "Grounding": 0.5945945945945946,
+          "Sentiment": 0.43243243243243246,
+          "Emotion": 0.21621621621621623,
+          "Intimacy": 0.0606406196146398,
+          "Empathy": 1.3513513513513513
+        },
+        "Nebraas": {
+          "Lexical": 0.13702745098039215,
+          "Semantic": 0.8465223008511114,
+          "Reflective": 0.7450980392156863,
+          "Grounding": 0.6666666666666666,
+          "Sentiment": 0.6666666666666666,
+          "Emotion": 0.5294117647058824,
+          "Intimacy": 0.09457752722151139,
+          "Empathy": 1.0588235294117647
+        },
+        "Nicolas": {
+          "Lexical": 0.09051880341880342,
+          "Semantic": 0.8370989764857496,
+          "Reflective": 0.8205128205128205,
+          "Grounding": 0.7094017094017094,
+          "Sentiment": 0.38461538461538464,
+          "Emotion": 0.26495726495726496,
+          "Intimacy": 0.07730622943013142,
+          "Empathy": 1.0341880341880343
+        },
+        "Paola": {
+          "Lexical": 0.16885217391304347,
+          "Semantic": 0.8670738520829574,
+          "Reflective": 0.6521739130434783,
+          "Grounding": 0.7391304347826086,
+          "Sentiment": 0.8695652173913043,
+          "Emotion": 0.782608695652174,
+          "Intimacy": 0.06436832573102869,
+          "Empathy": 1.0434782608695652
+        },
+        "Vanessa": {
+          "Lexical": 0.11425862068965517,
+          "Semantic": 0.8450765065078077,
+          "Reflective": 0.8189655172413793,
+          "Grounding": 0.7413793103448276,
+          "Sentiment": 0.4396551724137931,
+          "Emotion": 0.41379310344827586,
+          "Intimacy": 0.06915472203801418,
+          "Empathy": 0.8362068965517241
+        },
+        "elise": {
+          "Lexical": 0.14191666666666666,
+          "Semantic": 0.8620683699846268,
+          "Reflective": 0.8333333333333334,
+          "Grounding": 0.5277777777777778,
+          "Sentiment": 0.7777777777777778,
+          "Emotion": 0.75,
+          "Intimacy": 0.08545192786388928,
+          "Empathy": 1.0555555555555556
+        }
+      },
+      "family": "Ours",
+      "label": "Ours"
+    }
+  },
+  "paired_ours_vs_baseline": {
+    "memory": {
+      "Lexical": {
+        "mean_gain_for_ours": -0.0006,
+        "wins_ties_losses": "3/0/7",
+        "sign_p": 0.3438,
+        "wilcoxon_p": 0.6953
+      },
+      "Semantic": {
+        "mean_gain_for_ours": 0.0057,
+        "wins_ties_losses": "7/0/3",
+        "sign_p": 0.3438,
+        "wilcoxon_p": 0.0273
+      },
+      "Reflective": {
+        "mean_gain_for_ours": 0.1408,
+        "wins_ties_losses": "10/0/0",
+        "sign_p": 0.002,
+        "wilcoxon_p": 0.002
+      },
+      "Grounding": {
+        "mean_gain_for_ours": 0.1049,
+        "wins_ties_losses": "6/1/3",
+        "sign_p": 0.5078,
+        "wilcoxon_p": 0.0547
+      },
+      "Sentiment": {
+        "mean_gain_for_ours": -0.0149,
+        "wins_ties_losses": "3/3/4",
+        "sign_p": 1.0,
+        "wilcoxon_p": 0.4688
+      },
+      "Emotion": {
+        "mean_gain_for_ours": -0.0483,
+        "wins_ties_losses": "1/2/7",
+        "sign_p": 0.0703,
+        "wilcoxon_p": 0.0391
+      },
+      "Intimacy": {
+        "mean_gain_for_ours": -0.0016,
+        "wins_ties_losses": "4/0/6",
+        "sign_p": 0.7539,
+        "wilcoxon_p": 0.7695
+      },
+      "Empathy": {
+        "mean_gain_for_ours": 0.4062,
+        "wins_ties_losses": "10/0/0",
+        "sign_p": 0.002,
+        "wilcoxon_p": 0.002
+      }
+    },
+    "rag": {
+      "Lexical": {
+        "mean_gain_for_ours": -0.0139,
+        "wins_ties_losses": "1/0/9",
+        "sign_p": 0.0215,
+        "wilcoxon_p": 0.084
+      },
+      "Semantic": {
+        "mean_gain_for_ours": 0.0015,
+        "wins_ties_losses": "7/0/3",
+        "sign_p": 0.3438,
+        "wilcoxon_p": 0.4316
+      },
+      "Reflective": {
+        "mean_gain_for_ours": 0.1419,
+        "wins_ties_losses": "9/1/0",
+        "sign_p": 0.0039,
+        "wilcoxon_p": 0.0039
+      },
+      "Grounding": {
+        "mean_gain_for_ours": 0.08,
+        "wins_ties_losses": "6/1/3",
+        "sign_p": 0.5078,
+        "wilcoxon_p": 0.0938
+      },
+      "Sentiment": {
+        "mean_gain_for_ours": -0.0116,
+        "wins_ties_losses": "5/0/5",
+        "sign_p": 1.0,
+        "wilcoxon_p": 0.6211
+      },
+      "Emotion": {
+        "mean_gain_for_ours": -0.0299,
+        "wins_ties_losses": "4/2/4",
+        "sign_p": 1.0,
+        "wilcoxon_p": 0.4609
+      },
+      "Intimacy": {
+        "mean_gain_for_ours": -0.0043,
+        "wins_ties_losses": "4/0/6",
+        "sign_p": 0.7539,
+        "wilcoxon_p": 0.3223
+      },
+      "Empathy": {
+        "mean_gain_for_ours": 0.355,
+        "wins_ties_losses": "10/0/0",
+        "sign_p": 0.002,
+        "wilcoxon_p": 0.002
+      }
+    },
+    "phf": {
+      "Lexical": {
+        "mean_gain_for_ours": -0.0126,
+        "wins_ties_losses": "3/0/7",
+        "sign_p": 0.3438,
+        "wilcoxon_p": 0.1934
+      },
+      "Semantic": {
+        "mean_gain_for_ours": 0.003,
+        "wins_ties_losses": "8/0/2",
+        "sign_p": 0.1094,
+        "wilcoxon_p": 0.1055
+      },
+      "Reflective": {
+        "mean_gain_for_ours": 0.1399,
+        "wins_ties_losses": "9/0/1",
+        "sign_p": 0.0215,
+        "wilcoxon_p": 0.0039
+      },
+      "Grounding": {
+        "mean_gain_for_ours": 0.15,
+        "wins_ties_losses": "8/0/2",
+        "sign_p": 0.1094,
+        "wilcoxon_p": 0.0371
+      },
+      "Sentiment": {
+        "mean_gain_for_ours": -0.0323,
+        "wins_ties_losses": "3/1/6",
+        "sign_p": 0.5078,
+        "wilcoxon_p": 0.3008
+      },
+      "Emotion": {
+        "mean_gain_for_ours": -0.0315,
+        "wins_ties_losses": "3/1/6",
+        "sign_p": 0.5078,
+        "wilcoxon_p": 0.1719
+      },
+      "Intimacy": {
+        "mean_gain_for_ours": -0.0058,
+        "wins_ties_losses": "4/0/6",
+        "sign_p": 0.7539,
+        "wilcoxon_p": 0.2324
+      },
+      "Empathy": {
+        "mean_gain_for_ours": 0.4999,
+        "wins_ties_losses": "10/0/0",
+        "sign_p": 0.002,
+        "wilcoxon_p": 0.002
+      }
+    },
+    "aum": {
+      "Lexical": {
+        "mean_gain_for_ours": -0.0003,
+        "wins_ties_losses": "3/0/7",
+        "sign_p": 0.3438,
+        "wilcoxon_p": 0.5566
+      },
+      "Semantic": {
+        "mean_gain_for_ours": 0.0049,
+        "wins_ties_losses": "9/0/1",
+        "sign_p": 0.0215,
+        "wilcoxon_p": 0.0059
+      },
+      "Reflective": {
+        "mean_gain_for_ours": 0.1605,
+        "wins_ties_losses": "9/1/0",
+        "sign_p": 0.0039,
+        "wilcoxon_p": 0.0039
+      },
+      "Grounding": {
+        "mean_gain_for_ours": 0.1456,
+        "wins_ties_losses": "8/0/2",
+        "sign_p": 0.1094,
+        "wilcoxon_p": 0.0273
+      },
+      "Sentiment": {
+        "mean_gain_for_ours": -0.0113,
+        "wins_ties_losses": "4/1/5",
+        "sign_p": 1.0,
+        "wilcoxon_p": 0.6328
+      },
+      "Emotion": {
+        "mean_gain_for_ours": -0.0445,
+        "wins_ties_losses": "3/2/5",
+        "sign_p": 0.7266,
+        "wilcoxon_p": 0.3828
+      },
+      "Intimacy": {
+        "mean_gain_for_ours": -0.0027,
+        "wins_ties_losses": "4/0/6",
+        "sign_p": 0.7539,
+        "wilcoxon_p": 0.5566
+      },
+      "Empathy": {
+        "mean_gain_for_ours": 0.5113,
+        "wins_ties_losses": "10/0/0",
+        "sign_p": 0.002,
+        "wilcoxon_p": 0.002
+      }
+    },
+    "humanlm": {
+      "Lexical": {
+        "mean_gain_for_ours": 0.0032,
+        "wins_ties_losses": "5/0/5",
+        "sign_p": 1.0,
+        "wilcoxon_p": 0.8457
+      },
+      "Semantic": {
+        "mean_gain_for_ours": 0.0079,
+        "wins_ties_losses": "10/0/0",
+        "sign_p": 0.002,
+        "wilcoxon_p": 0.002
+      },
+      "Reflective": {
+        "mean_gain_for_ours": 0.1747,
+        "wins_ties_losses": "9/1/0",
+        "sign_p": 0.0039,
+        "wilcoxon_p": 0.0039
+      },
+      "Grounding": {
+        "mean_gain_for_ours": 0.1318,
+        "wins_ties_losses": "6/1/3",
+        "sign_p": 0.5078,
+        "wilcoxon_p": 0.0547
+      },
+      "Sentiment": {
+        "mean_gain_for_ours": -0.0247,
+        "wins_ties_losses": "4/0/6",
+        "sign_p": 0.7539,
+        "wilcoxon_p": 0.3105
+      },
+      "Emotion": {
+        "mean_gain_for_ours": -0.054,
+        "wins_ties_losses": "3/2/5",
+        "sign_p": 0.7266,
+        "wilcoxon_p": 0.7422
+      },
+      "Intimacy": {
+        "mean_gain_for_ours": -0.0039,
+        "wins_ties_losses": "3/0/7",
+        "sign_p": 0.3438,
+        "wilcoxon_p": 0.375
+      },
+      "Empathy": {
+        "mean_gain_for_ours": 0.7034,
+        "wins_ties_losses": "10/0/0",
+        "sign_p": 0.002,
+        "wilcoxon_p": 0.002
+      }
+    }
+  }
+}
